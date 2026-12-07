@@ -1,0 +1,28 @@
+{
+    "version": "1.1.6",
+    "description": "Stream Windows PC audio to a phone browser or receive phone audio over Bluetooth.",
+    "homepage": "https://looppair.com/",
+    "license": "Proprietary",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/lunacraftgames/LoopPair/releases/download/v1.1.6/LoopPair-Windows-x64-v1.1.6-Portable.exe#/LoopPair.exe",
+            "hash": "75b08ff2fd56fffacff08b5e1411ceab945396381dd3b63a8ebfd6d011027922"
+        }
+    },
+    "shortcuts": [
+        [
+            "LoopPair.exe",
+            "LoopPair"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/lunacraftgames/LoopPair"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/lunacraftgames/LoopPair/releases/download/v$version/LoopPair-Windows-x64-v$version-Portable.exe#/LoopPair.exe"
+            }
+        }
+    }
+}
